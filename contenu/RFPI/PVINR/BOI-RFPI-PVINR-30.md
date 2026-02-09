@@ -1,0 +1,18 @@
+---
+id: BOI-RFPI-PVINR-30
+etat: VIGUEUR
+titre: "RFPI - PVINR -  Recouvrement du prélèvement"
+date: 2013-06-24
+type: Contenu
+serie: RFPI
+division: PVINR
+url: https://bofip.impots.gouv.fr/bofip/7558-PGP.html/identifiant=BOI-RFPI-PVINR-30-20130624
+---
+
+1
+Il convient d’examiner successivement :
+- les modalités de recouvrement (chapitre 1, BOI-RFPI-PVINR-30-10)
+;
+- la nécessité de désigner un représentant accrédité (chapitre 2,
+BOI-RFPI-PVINR-30-20) ;
+- les obligations déclaratives (chapitre 3, BOI-RFPI-PVINR-30-30).

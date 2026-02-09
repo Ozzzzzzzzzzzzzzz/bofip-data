@@ -1,0 +1,121 @@
+---
+id: BOI-ANNX-000056
+etat: VIGUEUR
+titre: "ANNEXE - RSA - Évaluation de l'avantage résultant de l'usage privé d'un véhicule mis à la disposition du salarié"
+date: 2023-06-01
+type: Contenu
+serie: RSA
+division: RSA
+url: https://bofip.impots.gouv.fr/bofip/2469-PGP.html/identifiant=BOI-ANNX-000056-20230601
+---
+
+Évaluation de l'avantage résultant de l'usage privé d'un véhicule mis à la disposition du salarié selon le mode d'évaluation selon les dépenses réelles (évaluation annuelle), ou selon le forfait annuel&#13;
+	&#13;
+			Modes d'évaluation&#13;
+			&#13;
+			&#13;
+			Véhicule acheté&#13;
+			&#13;
+			&#13;
+			Véhicule en location (le cas échéant avec option d'achat)&#13;
+			&#13;
+		&#13;
+			Moins de 5 ans&#13;
+			&#13;
+			&#13;
+			Plus de 5 ans&#13;
+			&#13;
+		&#13;
+			Selon dépenses réelles (évaluation annuelle)&#13;
+			&#13;
+			&#13;
+			Dépenses prises en compte&#13;
+			&#13;
+			&#13;
+			Amortissement, soit 20 % du coût d'achat TTC du véhicule&#13;
+&#13;
+			+&#13;
+&#13;
+			assurances&#13;
+&#13;
+			+&#13;
+&#13;
+			frais d'entretien&#13;
+			&#13;
+			&#13;
+			Amortissement, soit 10 % du coût d'achat TTC du véhicule&#13;
+&#13;
+			+&#13;
+&#13;
+			assurances&#13;
+&#13;
+			+&#13;
+&#13;
+			frais d'entretien&#13;
+			&#13;
+			&#13;
+			Coût de location&#13;
+&#13;
+			+&#13;
+&#13;
+			assurances&#13;
+&#13;
+			+&#13;
+&#13;
+			frais d'entretien&#13;
+			&#13;
+		&#13;
+			Montant de l'avantage en nature&#13;
+			&#13;
+			&#13;
+			Montant total des dépenses ci-dessus&#13;
+&#13;
+			x&#13;
+&#13;
+			kilométrage à titre privé / kilométrage total du véhicule&#13;
+&#13;
+			+&#13;
+&#13;
+			le cas échéant, frais réels de carburant pris en charge par l'employeur&#13;
+			&#13;
+		&#13;
+			Selon forfait annuel&#13;
+			&#13;
+			&#13;
+			L'employeur ne paie pas le carburant&#13;
+			&#13;
+			&#13;
+			9 % du coût d'achat TTC du véhicule&#13;
+			&#13;
+			&#13;
+			6 % du coût d'achat TTC du véhicule&#13;
+			&#13;
+			&#13;
+			30 % du coût global annuel (location, assurance, entretien)&#13;
+&#13;
+			(évaluation plafonnée à celle applicable pour les véhicules achetés)&#13;
+			&#13;
+		&#13;
+			L'employeur paie le carburant&#13;
+			&#13;
+			&#13;
+			Idem + frais réels de carburant ou sur option&#13;
+&#13;
+			12 % du coût d'achat TTC du véhicule&#13;
+			&#13;
+			&#13;
+			Idem + frais réels de carburant ou sur option&#13;
+&#13;
+			9 % du coût d'achat TTC du véhicule&#13;
+			&#13;
+			&#13;
+			Idem + frais réels de carburant ou sur option&#13;
+&#13;
+			40 % du coût global annuel (location, assurance, entretien, carburant)&#13;
+&#13;
+			(évaluation plafonnée à celle applicable pour les véhicules achetés)&#13;
+			&#13;
+		Pour les véhicules électriques mis à disposition par l'employeur durant une période comprise entre le 1er janvier 2020 et le 31 décembre 2024 :&#13;
+&#13;
+les frais d’électricité payés par l’employeur pour la recharge du véhicule n’entrent pas en compte dans le calcul de l’avantage en nature ;&#13;
+	l’avantage en nature d'un véhicule fonctionnant exclusivement à l'énergie électrique est évalué après application d'un abattement de 50 % dont le montant est plafonné à 1 800 € par an.&#13;
